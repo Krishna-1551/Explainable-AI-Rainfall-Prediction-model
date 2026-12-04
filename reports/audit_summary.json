@@ -1,0 +1,22 @@
+{
+  "rainfall_records": 41356,
+  "rainfall_stations": 9,
+  "rainfall_start": "1991-06-01",
+  "rainfall_end": "2024-12-31",
+  "rainfall_missing_values": 1040,
+  "daily_weather_records": 29392,
+  "daily_weather_indexes": [
+    "42459",
+    "42667",
+    "42669",
+    "42672"
+  ],
+  "synoptic_records": 97505,
+  "synoptic_indexes": [
+    "42459",
+    "42667",
+    "42669",
+    "42672"
+  ],
+  "important_warning": "Station mappings are candidate matches, not official confirmations. Do not merge until verified."
+}
