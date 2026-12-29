@@ -40,7 +40,7 @@ def live_data(lat, lon, refresh_key):
 
 @st.cache_resource
 def load_model():
-    ck = torch.load(CKPT, map_location="cpu", weights_only=False)
+    ck = torch.load(CKPT, map_location="cpu", weights_only=True)
     model = LiveWeatherRainfallTransformer(
         n_stations=len(ck["station_ids"]),
         history_len=ck["history_len"],
