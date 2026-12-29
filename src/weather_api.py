@@ -34,7 +34,7 @@ def fetch_live_weather(latitude, longitude, forecast_days=7):
         "wind_speed_unit": "kmh",
         "precipitation_unit": "mm"
     }
-    response=requests.get(FORECAST_URL,params=params,timeout=TIMEOUT)
+    response=requests.get(FORECAST_URL,params=params,timeout=TIMEOUT,verify=True)
     response.raise_for_status()
     payload=response.json()
     if payload.get("error"):
