@@ -1,0 +1,84 @@
+{
+  "n_eval_days": 250,
+  "n_station_evals": 1750,
+  "pooled_variogram": {
+    "nugget": 0.0612,
+    "partial_sill": 0.2916,
+    "range_km": 103.96
+  },
+  "methods": {
+    "IDW_p1": {
+      "MAE_mm": 7.9692,
+      "RMSE_mm": 14.963,
+      "R2": 0.5937
+    },
+    "IDW_p2": {
+      "MAE_mm": 7.9381,
+      "RMSE_mm": 15.0048,
+      "R2": 0.5915
+    },
+    "Ordinary_Kriging": {
+      "MAE_mm": 7.565,
+      "RMSE_mm": 14.5438,
+      "R2": 0.6162
+    }
+  },
+  "per_station_loso": [
+    {
+      "station_id": "104237716",
+      "station_name": "BARELI (REV)",
+      "IDW_p2_MAE": 8.926,
+      "IDW_p2_R2": 0.536,
+      "Kriging_MAE": 8.387,
+      "Kriging_R2": 0.577
+    },
+    {
+      "station_id": "104237802",
+      "station_name": "UDAIPURA (REV)",
+      "IDW_p2_MAE": 8.331,
+      "IDW_p2_R2": 0.608,
+      "Kriging_MAE": 7.881,
+      "Kriging_R2": 0.645
+    },
+    {
+      "station_id": "104237805",
+      "station_name": "SALWANI(SILVANI) (REV)",
+      "IDW_p2_MAE": 7.545,
+      "IDW_p2_R2": 0.44,
+      "Kriging_MAE": 6.955,
+      "Kriging_R2": 0.512
+    },
+    {
+      "station_id": "408237713",
+      "station_name": "RAISEN (AWS)",
+      "IDW_p2_MAE": 7.34,
+      "IDW_p2_R2": 0.678,
+      "Kriging_MAE": 7.419,
+      "Kriging_R2": 0.689
+    },
+    {
+      "station_id": "408237719",
+      "station_name": "BERASIA (REV)",
+      "IDW_p2_MAE": 8.143,
+      "IDW_p2_R2": 0.197,
+      "Kriging_MAE": 8.039,
+      "Kriging_R2": 0.181
+    },
+    {
+      "station_id": "408237803",
+      "station_name": "BEGUMGANJ (REV)",
+      "IDW_p2_MAE": 8.843,
+      "IDW_p2_R2": 0.642,
+      "Kriging_MAE": 8.448,
+      "Kriging_R2": 0.639
+    },
+    {
+      "station_id": "408237804",
+      "station_name": "GHAIRATGANJ (REV)",
+      "IDW_p2_MAE": 6.438,
+      "IDW_p2_R2": 0.762,
+      "Kriging_MAE": 5.825,
+      "Kriging_R2": 0.791
+    }
+  ]
+}
